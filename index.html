@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OmniDance | ECCV 2026</title>
+    <meta
+      name="description"
+      content="OmniDance: Multimodal Driven Dance Video Generation with Large-scale Internet Data."
+    />
+    <meta property="og:title" content="OmniDance" />
+    <meta
+      property="og:description"
+      content="Multimodal driven dance video generation with large-scale Internet data."
+    />
+    <meta property="og:image" content="assets/images/video_poster.jpg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="paper-hero">
+      <nav class="topbar" aria-label="Primary">
+        <a class="brand" href="#">OmniDance</a>
+        <div class="navlinks">
+          <a href="#abstract">Abstract</a>
+          <a href="#video">Video</a>
+          <a href="#highlights">Highlights</a>
+          <a href="#bibtex">BibTeX</a>
+        </div>
+      </nav>
+
+      <section class="hero-title" aria-labelledby="page-title">
+        <p class="venue">ECCV 2026 Submission</p>
+        <h1 id="page-title">OmniDance</h1>
+        <p class="subtitle">
+          Multimodal Driven Dance Video Generation with Large-scale Internet Data
+        </p>
+
+        <p class="authors">
+          <span>Anonymous ECCV 2026 Submission</span>
+        </p>
+        <p class="affiliations">
+          <span>Paper ID #5047</span>
+        </p>
+
+        <div class="actions" aria-label="Project links">
+          <a class="button primary" href="assets/papers/omnidance-eccv-0305.pdf">Paper</a>
+          <a class="button" href="assets/videos/omnidance-eccv.mp4">Video</a>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section id="abstract" class="section abstract-section">
+        <div class="abstract-card">
+          <p class="section-kicker">Abstract</p>
+          <p>
+            Music-driven dance video generation aims to synthesize expressive human
+            motion that is temporally aligned with music while maintaining high visual
+            fidelity. Existing methods still struggle to generate dance videos that
+            simultaneously exhibit expressive motion and high visual quality, largely due
+            to limited dance-specific data and the difficulty of integrating music into
+            video generation foundation models.
+          </p>
+          <p>
+            We introduce <strong>CIPE-Dance</strong>, a large-scale Internet-sourced
+            dance video dataset with choreography-informed text annotations, and propose
+            <strong>OmniDance</strong>, a framework-level recipe for integrating music
+            into a TI2V foundation model without sacrificing controllability or visual
+            fidelity. OmniDance supports unified TI2V, MI2V, and MTI2V generation through
+            depth-aware specialization, anchored curriculum learning, and
+            modality-specialized time-dependent CFG.
+          </p>
+        </div>
+      </section>
+
+      <section id="video" class="section overview-section">
+        <div class="section-heading center">
+          <p class="section-kicker">Overview Video</p>
+          <h2>Video</h2>
+        </div>
+        <video
+          class="overview-video"
+          controls
+          playsinline
+          poster="assets/images/video_poster.jpg"
+        >
+          <source src="assets/videos/omnidance-eccv.mp4" type="video/mp4" />
+        </video>
+      </section>
+
+      <section id="highlights" class="section">
+        <div class="section-heading">
+          <p class="section-kicker">Results</p>
+          <h2>Highlights</h2>
+        </div>
+        <div class="highlight-grid">
+          <article class="highlight-card">
+            <p class="card-kicker">Dataset</p>
+            <h3>CIPE-Dance</h3>
+            <p>
+              A large-scale Internet-sourced dance video dataset with roughly 300k
+              high-quality clips, over 400 hours of content, and broad coverage of
+              dancers, environments, and genres.
+            </p>
+          </article>
+          <article class="highlight-card">
+            <p class="card-kicker">Framework</p>
+            <h3>Unified Multimodal Generation</h3>
+            <p>
+              A single OmniDance model supports text-image-to-video, music-image-to-video,
+              and music-text-image-to-video dance generation.
+            </p>
+          </article>
+          <article class="highlight-card">
+            <p class="card-kicker">Training</p>
+            <h3>Easy-to-Hard Specialization</h3>
+            <p>
+              The method combines depth-aware architecture design, anchored curriculum
+              learning, and modality-specialized inference for robust music-text control.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section tasks-section">
+        <div class="section-heading">
+          <p class="section-kicker">Results</p>
+          <h2>Generation Tasks</h2>
+        </div>
+        <div class="task-strip">
+          <div class="task-pill">
+            <span>TI2V</span>
+            <strong>Text + Image to Video</strong>
+          </div>
+          <div class="task-pill">
+            <span>MI2V</span>
+            <strong>Music + Image to Video</strong>
+          </div>
+          <div class="task-pill">
+            <span>MTI2V</span>
+            <strong>Music + Text + Image to Video</strong>
+          </div>
+        </div>
+      </section>
+
+      <section id="bibtex" class="section citation-section">
+        <div class="section-heading">
+          <p class="section-kicker">Citation</p>
+          <h2>BibTeX</h2>
+        </div>
+        <pre><code>@inproceedings{anonymous2026omnidance,
+  title={OmniDance: Multimodal Driven Dance Video Generation with Large-scale Internet Data},
+  author={Anonymous},
+  booktitle={European Conference on Computer Vision},
+  year={2026}
+}</code></pre>
+      </section>
+    </main>
+
+    <footer>
+      <p>OmniDance &middot; ECCV 2026</p>
+    </footer>
+  </body>
+</html>
