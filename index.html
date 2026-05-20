@@ -23,28 +23,48 @@
         <div class="navlinks">
           <a href="#abstract">Abstract</a>
           <a href="#video">Video</a>
-          <a href="#highlights">Highlights</a>
+          <a href="#dataset">Dataset</a>
+          <a href="#method">Method</a>
+          <a href="#results">Results</a>
           <a href="#bibtex">BibTeX</a>
         </div>
       </nav>
 
       <section class="hero-title" aria-labelledby="page-title">
-        <p class="venue">ECCV 2026 Submission</p>
+        <p class="venue">ECCV 2026</p>
         <h1 id="page-title">OmniDance</h1>
         <p class="subtitle">
           Multimodal Driven Dance Video Generation with Large-scale Internet Data
         </p>
 
         <p class="authors">
-          <span>Anonymous ECCV 2026 Submission</span>
+          <span>Kaixing Yang<sup>1</sup></span>
+          <span>Jiashu Zhu<sup>2,*</sup></span>
+          <span>Xulong Tang<sup>5</sup></span>
+          <span>Ziqiao Peng<sup>1</sup></span>
+          <span>Xiangyue Zhang<sup>4</sup></span>
+          <span>Chubin Chen<sup>3</sup></span>
+          <span>Puwei Wang<sup>1,&dagger;</sup></span>
+          <span>Jiahong Wu<sup>2,&dagger;</sup></span>
+          <span>Xiangxiang Chu<sup>2</sup></span>
+          <span>Hongyan Liu<sup>3</sup></span>
+          <span>Jun He<sup>1,&dagger;</sup></span>
         </p>
         <p class="affiliations">
-          <span>Paper ID #5047</span>
+          <span><sup>1</sup>Renmin University of China</span>
+          <span><sup>2</sup>AMap, Alibaba</span>
+          <span><sup>3</sup>Tsinghua University</span>
+          <span><sup>4</sup>Wuhan University</span>
+          <span><sup>5</sup>Malou Tech Inc</span>
+        </p>
+        <p class="author-notes">
+          <sup>*</sup>Project Leader &nbsp; <sup>&dagger;</sup>Corresponding Authors
         </p>
 
         <div class="actions" aria-label="Project links">
-          <a class="button primary" href="assets/papers/omnidance-eccv-0305.pdf">Paper</a>
+          <a class="button primary" href="assets/papers/omnidance-eccv-2026.pdf">Paper</a>
           <a class="button" href="assets/videos/omnidance-eccv.mp4">Video</a>
+          <a class="button" href="https://github.com/AMAP-ML/OmniDance">Code</a>
         </div>
       </section>
     </header>
@@ -88,44 +108,62 @@
         </video>
       </section>
 
-      <section id="highlights" class="section">
+      <section id="dataset" class="section feature-section">
         <div class="section-heading">
-          <p class="section-kicker">Results</p>
-          <h2>Highlights</h2>
+          <p class="section-kicker">Dataset</p>
+          <h2>CIPE-Dance</h2>
         </div>
-        <div class="highlight-grid">
-          <article class="highlight-card">
-            <p class="card-kicker">Dataset</p>
-            <h3>CIPE-Dance</h3>
-            <p>
-              A large-scale Internet-sourced dance video dataset with roughly 300k
-              high-quality clips, over 400 hours of content, and broad coverage of
-              dancers, environments, and genres.
-            </p>
-          </article>
-          <article class="highlight-card">
-            <p class="card-kicker">Framework</p>
-            <h3>Unified Multimodal Generation</h3>
-            <p>
-              A single OmniDance model supports text-image-to-video, music-image-to-video,
-              and music-text-image-to-video dance generation.
-            </p>
-          </article>
-          <article class="highlight-card">
-            <p class="card-kicker">Training</p>
-            <h3>Easy-to-Hard Specialization</h3>
-            <p>
-              The method combines depth-aware architecture design, anchored curriculum
-              learning, and modality-specialized inference for robust music-text control.
-            </p>
-          </article>
+        <div class="feature-layout">
+          <img src="assets/images/dataset.jpg" alt="CIPE-Dance data collection and statistics" />
+          <div class="stat-grid" aria-label="Dataset summary">
+            <div class="stat-card">
+              <strong>300K</strong>
+              <span>high-quality clips</span>
+            </div>
+            <div class="stat-card">
+              <strong>400+</strong>
+              <span>video hours</span>
+            </div>
+            <div class="stat-card">
+              <strong>30+</strong>
+              <span>dance genres</span>
+            </div>
+            <div class="stat-card">
+              <strong>5</strong>
+              <span>annotation aspects</span>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section class="section tasks-section">
+      <section id="method" class="section feature-section">
+        <div class="section-heading">
+          <p class="section-kicker">Method</p>
+          <h2>OmniDance Framework</h2>
+        </div>
+        <div class="feature-layout reverse">
+          <img src="assets/images/method.jpg" alt="OmniDance framework overview" />
+          <div class="method-list" aria-label="Method modules">
+            <article>
+              <span>01</span>
+              <h3>Music-Text Progressive Specialization</h3>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Curriculum Learning Training Strategy</h3>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Modality-Specialized Inference Strategy</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="results" class="section">
         <div class="section-heading">
           <p class="section-kicker">Results</p>
-          <h2>Generation Tasks</h2>
+          <h2>Generation Results</h2>
         </div>
         <div class="task-strip">
           <div class="task-pill">
@@ -141,6 +179,48 @@
             <strong>Music + Text + Image to Video</strong>
           </div>
         </div>
+        <div class="result-grid">
+          <article class="result-card">
+            <video controls muted loop playsinline preload="metadata" poster="assets/images/results/showcase.jpg">
+              <source src="assets/videos/results/showcase.mp4" type="video/mp4" />
+            </video>
+          </article>
+          <article class="result-card">
+            <video controls muted loop playsinline preload="metadata" poster="assets/images/results/same_image_different_music.jpg">
+              <source src="assets/videos/results/same_image_different_music.mp4" type="video/mp4" />
+            </video>
+          </article>
+          <article class="result-card">
+            <video controls muted loop playsinline preload="metadata" poster="assets/images/results/same_music_case_1.jpg">
+              <source src="assets/videos/results/same_music_case_1.mp4" type="video/mp4" />
+            </video>
+          </article>
+          <article class="result-card">
+            <video controls muted loop playsinline preload="metadata" poster="assets/images/results/same_music_case_2.jpg">
+              <source src="assets/videos/results/same_music_case_2.mp4" type="video/mp4" />
+            </video>
+          </article>
+          <article class="result-card">
+            <video controls muted loop playsinline preload="metadata" poster="assets/images/results/ti2v_comparison_case_1.jpg">
+              <source src="assets/videos/results/ti2v_comparison_case_1.mp4" type="video/mp4" />
+            </video>
+          </article>
+          <article class="result-card">
+            <video controls muted loop playsinline preload="metadata" poster="assets/images/results/ti2v_comparison_case_2.jpg">
+              <source src="assets/videos/results/ti2v_comparison_case_2.mp4" type="video/mp4" />
+            </video>
+          </article>
+          <article class="result-card">
+            <video controls muted loop playsinline preload="metadata" poster="assets/images/results/mi2v_comparison_case_1.jpg">
+              <source src="assets/videos/results/mi2v_comparison_case_1.mp4" type="video/mp4" />
+            </video>
+          </article>
+          <article class="result-card">
+            <video controls muted loop playsinline preload="metadata" poster="assets/images/results/mi2v_comparison_case_2.jpg">
+              <source src="assets/videos/results/mi2v_comparison_case_2.mp4" type="video/mp4" />
+            </video>
+          </article>
+        </div>
       </section>
 
       <section id="bibtex" class="section citation-section">
@@ -148,10 +228,10 @@
           <p class="section-kicker">Citation</p>
           <h2>BibTeX</h2>
         </div>
-        <pre><code>@inproceedings{anonymous2026omnidance,
+        <pre><code>@article{omnidance2026,
   title={OmniDance: Multimodal Driven Dance Video Generation with Large-scale Internet Data},
-  author={Anonymous},
-  booktitle={European Conference on Computer Vision},
+  author={Yang, Kaixing and Zhu, Jiashu and Tang, Xulong and Peng, Ziqiao and Zhang, Xiangyue and Chen, Chubin and Wang, Puwei and Wu, Jiahong and Chu, Xiangxiang and Liu, Hongyan and He, Jun},
+  journal={ECCV},
   year={2026}
 }</code></pre>
       </section>
